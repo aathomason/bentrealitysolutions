@@ -1,1 +1,112 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bentreality Solutions | AR Library</title>
+
+  <script type="module"
+    src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js">
+  </script>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #121923;
+      color: white;
+      text-align: center;
+    }
+
+    header {
+      padding: 35px 20px;
+      background: #1d2938;
+    }
+
+    h1 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      color: #b5c4d6;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    model-viewer {
+      width: 100%;
+      height: 450px;
+      background: #263447;
+      border-radius: 15px;
+    }
+
+    button {
+      background: #36a6a0;
+      color: white;
+      padding: 15px 25px;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    footer {
+      padding: 30px;
+      color: #8b9bad;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>BENTREALITY SOLUTIONS</h1>
+    <p class="subtitle">
+      Explore. Interact. Experience Reality.
+    </p>
+  </header>
+
+  <main>
+    <h2>3D & Augmented Reality Model Library</h2>
+
+    <p>
+      Explore interactive 3D models and bring them
+      into your world using augmented reality.
+    </p>
+
+    <model-viewer
+      src="models/example.glb"
+      ios-src="models/example.usdz"
+      alt="3D augmented reality model"
+      ar
+      ar-modes="webxr scene-viewer quick-look"
+      camera-controls
+      auto-rotate
+      shadow-intensity="1">
+
+      <button slot="ar-button">
+        VIEW IN YOUR SPACE (AR)
+      </button>
+
+    </model-viewer>
+
+    <p>
+      Select a model and explore it in three dimensions.
+    </p>
+
+  </main>
+
+  <footer>
+    © 2026 Bentreality Solutions
+  </footer>
+
+</body>
+</html>
+
